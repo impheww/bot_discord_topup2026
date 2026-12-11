@@ -209,7 +209,7 @@ class AngpaoModal(discord.ui.Modal, title="( กรุณากรอกลิ�
             print("🔥 USING TIMEOUT 60")
             res = await asyncio.to_thread(
                 requests.post,
-                "https://discordrolebotbackend-production.up.railway.app/redeem",
+                "https://discordrolebotbackend-production-a0b29b43.up.railway.app/redeem",
                 json={
                     "user_id": user_id,
                     "link": link_value
@@ -634,7 +634,7 @@ class PromptPayRoleSelect(discord.ui.Select):
         )
 
         embed.set_footer(
-            text="ไม่คืนเงินทุกกรณี โปรดตรวจสอบความถูกต้อง!! หาก QR ไม่ขึ้นโปรดรีเฟรซ Discord หรือติดต่อแอดมิน"
+            text="ไม่คืนเงินทุกกรณี โปรดตรวจสอบความถูกต้อง!"
         )
 
         await interaction.response.send_message(
@@ -891,7 +891,7 @@ async def shop(interaction: discord.Interaction):
         return
     # title อั่งเปา
     embed = discord.Embed(
-        title=" <a:bowl_pink:1484474337061765122> 𝐀𝐔𝐓𝐎 𝐁𝐔𝐘 𝐑𝐎𝐋𝐄 <a:bowl_pink:1484474337061765122>  (รับทรูวอเล็ทเ/พร้อมเพย์)",
+        title=" <a:bowl_pink:1484474337061765122> 𝐀𝐔𝐓𝐎 𝐁𝐔𝐘 𝐑𝐎𝐋𝐄 <a:bowl_pink:1484474337061765122>  (รับทรูวอเล็ท/พร้อมเพย์)",
         description="> **<a:angpao:1472134389763932350> ระบบซื้อยศอัตโนมัติ [24 ชั่วโมง] ✨** ",
         color=discord.Color.red()
     )
